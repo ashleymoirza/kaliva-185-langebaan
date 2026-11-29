@@ -7,27 +7,29 @@
    * Browsing Experience: Airbnb Design System (warm, photography-forward, travel magazine)
    * Checkout/Payment: Stripe Design System (precise, trustworthy, financial-grade)
    * 
+   * Brand: Luxury Coastal — Sea Green + Warm Sand
+   * 
    * Fonts:
    * - DM Sans (Airbnb Cereal VF substitute) for content/marketing
    * - Source Sans 3 (sohne-var substitute) for forms/checkout
    * - Geist Mono for code/technical
    */
 
-  /* === KALIVA BRAND COLORS === */
-  /* Primary brand blue — mapped from Airbnb Rausch Red / Stripe Purple */
-  --color-brand-50: #eff6ff;
-  --color-brand-100: #dbeafe;
-  --color-brand-200: #bfdbfe;
-  --color-brand-300: #93c5fd;
-  --color-brand-400: #60a5fa;
-  --color-brand-500: #3b82f6;
-  --color-brand-600: #2572eb;  /* Primary CTA */
-  --color-brand-700: #1d5fd8;  /* Primary hover */
-  --color-brand-800: #1e40af;
-  --color-brand-900: #1e3a8a;
-  --color-brand-950: #172554;
+  /* === KALIVA BRAND COLORS — SEA GREEN + WARM SAND === */
+  /* Primary brand: Sea Green (trust, nature, lagoon) */
+  --color-brand-50: #f0fdfa;
+  --color-brand-100: #ccfbf1;
+  --color-brand-200: #99f6e4;
+  --color-brand-300: #5eead4;
+  --color-brand-400: #2dd4bf;
+  --color-brand-500: #14b8a6;
+  --color-brand-600: #0d9488;  /* Primary CTA */
+  --color-brand-700: #0f766e;  /* Primary hover */
+  --color-brand-800: #115e59;
+  --color-brand-900: #134e4a;
+  --color-brand-950: #042f2e;
 
-  /* Warm accent (coral/terracotta) — Airbnb-inspired warmth for highlights */
+  /* Warm accent: Terracotta/Coral (warmth, braai, sunset) */
   --color-accent-50: #fff7ed;
   --color-accent-100: #ffedd5;
   --color-accent-200: #fed7aa;
@@ -161,10 +163,10 @@
   --text-stripe-micro: clamp(0.5rem, 0.5vw + 0.45rem, 0.63rem);     /* 8-10px */
 
   /* === SHADOWS (Unified) === */
-  --shadow-card: var(--shadow-airbnb-card);
-  --shadow-card-hover: var(--shadow-airbnb-hover);
-  --shadow-elevated: var(--shadow-stripe-elevated);
-  --shadow-deep: var(--shadow-stripe-deep);
+  --shadow-card: rgba(0,0,0,0.02) 0px 0px 0px 1px, rgba(0,0,0,0.04) 0px 2px 6px, rgba(0,0,0,0.1) 0px 4px 8px;
+  --shadow-card-hover: rgba(0,0,0,0.08) 0px 4px 12px;
+  --shadow-elevated: rgba(50,50,93,0.25) 0px 30px 45px -30px, rgba(0,0,0,0.1) 0px 18px 36px -18px;
+  --shadow-deep: rgba(3,3,39,0.25) 0px 14px 21px -14px, rgba(0,0,0,0.1) 0px 8px 17px -8px;
   --shadow-sticky: rgba(0, 0, 0, 0.05) 0px 4px 12px;
 
   /* === BORDER RADIUS (Unified) === */
@@ -197,7 +199,7 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #1a1a2e; /* Warm dark navy, not black */
+  --foreground: #0f1f2a; /* Deep sea navy, warm not black */
 }
 
 html {

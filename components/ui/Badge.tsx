@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
-export type BadgeVariant = "default" | "success" | "warning" | "error" | "outline" | "brand" | "accent";
+export type BadgeVariant = "default" | "success" | "warning" | "error" | "outline" | "brand" | "accent" | "sea" | "flagship";
 export type BadgeSize = "sm" | "md" | "lg";
 
 const VARIANTS: Record<BadgeVariant, string> = {
@@ -12,6 +12,8 @@ const VARIANTS: Record<BadgeVariant, string> = {
   outline: "bg-transparent text-slate-700 ring-1 ring-slate-200",
   brand: "bg-brand-50 text-brand-800 ring-1 ring-brand-100",
   accent: "bg-accent-50 text-accent-800 ring-1 ring-accent-100",
+  sea: "bg-brand-50 text-brand-800 ring-1 ring-brand-100",
+  flagship: "bg-gradient-to-r from-accent-500 to-accent-600 text-white",
 };
 
 const SIZES: Record<BadgeSize, string> = {

@@ -27,21 +27,21 @@ const SIZES: Record<Size, string> = {
 };
 
 const VARIANTS: Record<LinkVariant, string> = {
-  // Airbnb-style primary (near-black)
-  primary: "rounded-xl bg-airbnb-text text-white hover:bg-brand-600 shadow-sm hover:shadow-card-hover",
-  // Airbnb-style secondary (light surface)
-  secondary: "rounded-xl bg-airbnb-surface text-airbnb-text hover:bg-airbnb-border shadow-sm hover:shadow-card-hover",
+  // Primary: Sea Green (trust, lagoon, nature)
+  primary: "rounded-xl bg-brand-600 text-white hover:bg-brand-700 shadow-card hover:shadow-card-hover transition-shadow-card",
+  // Secondary: Warm sand surface
+  secondary: "rounded-xl bg-sand-100 text-airbnb-text hover:bg-sand-200 border border-sand-200 shadow-card hover:shadow-card-hover transition-shadow-card",
   ghost: "rounded-xl text-brand-700 hover:bg-brand-50",
-  outline: "rounded-xl border border-brand-300 text-brand-700 hover:bg-brand-50 hover:border-brand-400",
-  whatsapp: "rounded-xl bg-[#25D366] text-white hover:bg-[#1ebe5b] shadow-sm hover:shadow-card-hover",
-  accent: "rounded-xl bg-accent-500 text-white hover:bg-accent-600 shadow-sm hover:shadow-card-hover",
+  outline: "rounded-xl border-2 border-brand-600 text-brand-600 hover:bg-brand-50 hover:border-brand-700",
+  whatsapp: "rounded-xl bg-[#25D366] text-white hover:bg-[#1ebe5b] shadow-card hover:shadow-card-hover transition-shadow-card",
+  accent: "rounded-xl bg-accent-500 text-white hover:bg-accent-600 shadow-card hover:shadow-card-hover transition-shadow-card",
   // Stripe-style precision buttons
   "stripe-primary": "rounded-[4px] bg-brand-600 text-white hover:bg-brand-700 font-stripe",
-  "stripe-ghost": "rounded-[4px] border border-stripe-border-focus bg-transparent text-brand-600 hover:bg-[rgba(83,58,253,0.05)] font-stripe",
+  "stripe-ghost": "rounded-[4px] border border-stripe-border-focus bg-transparent text-brand-600 hover:bg-[rgba(13,148,136,0.05)] font-stripe",
 };
 
 const circleStyles =
-  "inline-flex items-center justify-center w-11 h-11 rounded-full bg-airbnb-surface text-airbnb-text shadow-airbnb-card hover:shadow-airbnb-hover active:scale-[0.92] transition-all duration-150";
+  "inline-flex items-center justify-center w-12 h-12 rounded-full bg-white text-airbnb-text shadow-airbnb-card hover:shadow-airbnb-hover active:scale-[0.95] transition-all duration-150";
 
 export function Button({
   variant = "primary",

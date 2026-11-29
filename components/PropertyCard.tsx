@@ -27,7 +27,7 @@ export default function PropertyCard({ property }: { property: Property }) {
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" aria-hidden="true" />
         <div className="absolute left-3 top-3 flex flex-col gap-1.5">
-          <Badge variant="brand" className="shadow-card">
+          <Badge variant="sea" className="shadow-card">
             {property.location}
           </Badge>
           {property.featured && (

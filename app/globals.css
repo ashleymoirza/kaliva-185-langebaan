@@ -1,47 +1,36 @@
 @import "tailwindcss";
 
 @theme {
-  /* 
-   * Kaliva 185 Langebaan — Design System
-   * 
-   * Browsing Experience: Airbnb Design System (warm, photography-forward, travel magazine)
-   * Checkout/Payment: Stripe Design System (precise, trustworthy, financial-grade)
-   * 
-   * Brand: Luxury Coastal — Sea Green + Warm Sand
-   * 
-   * Fonts:
-   * - DM Sans (Airbnb Cereal VF substitute) for content/marketing
-   * - Source Sans 3 (sohne-var substitute) for forms/checkout
-   * - Geist Mono for code/technical
-   */
+  /* === KALIVA 185 LANGEBAAN — LUXURY COASTAL DESIGN SYSTEM === */
+  /* Brand: Sea Green (trust, lagoon, nature) + Warm Sand neutrals + Coral accent (braai, sunset) */
+  /* Inspired by Airbnb Luxe + Stripe precision + coastal South African elegance */
 
-  /* === KALIVA BRAND COLORS — SEA GREEN + WARM SAND === */
-  /* Primary brand: Sea Green (trust, nature, lagoon) */
+  /* --- Primary Brand: Sea Green --- */
   --color-brand-50: #f0fdfa;
   --color-brand-100: #ccfbf1;
   --color-brand-200: #99f6e4;
   --color-brand-300: #5eead4;
   --color-brand-400: #2dd4bf;
-  --color-brand-500: #14b8a6;
-  --color-brand-600: #0d9488;  /* Primary CTA */
-  --color-brand-700: #0f766e;  /* Primary hover */
+  --color-brand-500: #14b8a6;   /* Primary CTA */
+  --color-brand-600: #0d9488;   /* Primary hover / active */
+  --color-brand-700: #0f766e;
   --color-brand-800: #115e59;
   --color-brand-900: #134e4a;
   --color-brand-950: #042f2e;
 
-  /* Warm accent: Terracotta/Coral (warmth, braai, sunset) */
+  /* --- Warm Accent: Coral / Terracotta (braai warmth, sunset) --- */
   --color-accent-50: #fff7ed;
   --color-accent-100: #ffedd5;
   --color-accent-200: #fed7aa;
   --color-accent-300: #fdba74;
   --color-accent-400: #fb923c;
-  --color-accent-500: #f97316;
+  --color-accent-500: #f97316;   /* Accent CTA */
   --color-accent-600: #ea580c;
   --color-accent-700: #c2410c;
   --color-accent-800: #9a3412;
   --color-accent-900: #7c2d12;
 
-  /* Sea/teal for secondary actions */
+  /* --- Coastal Secondary: Sea / Teal --- */
   --color-sea-50: #f0fdfa;
   --color-sea-100: #ccfbf1;
   --color-sea-200: #99f6e4;
@@ -53,7 +42,7 @@
   --color-sea-800: #115e59;
   --color-sea-900: #134e4a;
 
-  /* Warm sand neutrals — Airbnb travel magazine feel */
+  /* --- Warm Sand Neutrals (Airbnb travel magazine feel) --- */
   --color-sand-50: #fdfaf6;
   --color-sand-100: #f7f1e3;
   --color-sand-200: #efe3c8;
@@ -65,7 +54,7 @@
   --color-sand-800: #724e34;
   --color-sand-900: #5f4130;
 
-  /* Semantic colors */
+  /* --- Semantic --- */
   --color-success-50: #f0fdf4;
   --color-success-500: #22c55e;
   --color-success-600: #16a34a;
@@ -80,132 +69,87 @@
   --color-error-600: #dc2626;
   --color-error-700: #b91c1c;
 
-  /* === AIRBNB DESIGN TOKENS === */
-  /* Near-black text (warm, not cold) */
+  /* --- Airbnb-inspired Near-neutrals (warm, not cold) --- */
   --color-airbnb-text: #222222;
-  --color-airbnb-text-secondary: #6a6a6a;
+  --color-airbnb-text-secondary: #6b5b4a;
   --color-airbnb-text-disabled: rgba(0,0,0,0.24);
-  --color-airbnb-border: #c1c1c1;
-  --color-airbnb-surface: #f2f2f2;
+  --color-airbnb-border: #d4c5b2;
+  --color-airbnb-surface: #faf8f5;
   --color-airbnb-white: #ffffff;
-  --color-airbnb-rausch: #ff385c;
-  --color-airbnb-rausch-dark: #e00b41;
-  --color-airbnb-luxe: #460479;
-  --color-airbnb-plus: #92174d;
+  --color-airbnb-luxe: #4a2c2a;
 
-  /* Airbnb three-layer shadows */
+  /* --- Three-Layer Shadows (signature Airbnb) --- */
   --shadow-airbnb-card: rgba(0,0,0,0.02) 0px 0px 0px 1px, rgba(0,0,0,0.04) 0px 2px 6px, rgba(0,0,0,0.1) 0px 4px 8px;
   --shadow-airbnb-hover: rgba(0,0,0,0.08) 0px 4px 12px;
-  --shadow-airbnb-focus: rgb(255,255,255) 0px 0px 0px 4px;
+  --shadow-airbnb-focus: rgba(255,255,255,0.2) 0px 0px 0px 4px;
 
-  /* Airbnb border radius scale */
+  /* --- Elevated / Deep Shadows --- */
+  --shadow-elevated: rgba(10,24,32,0.15) 0px 25px 50px -12px;
+  --shadow-deep: rgba(5,15,22,0.25) 0px 14px 28px -4px;
+
+  /* --- Border Radius Scale --- */
   --radius-airbnb-subtle: 4px;
   --radius-airbnb-standard: 8px;
   --radius-airbnb-badge: 14px;
-  --radius-airbnb-card: 20px;
+  --radius-airbnb-card: 20px;          /* Signature Airbnb card radius */
   --radius-airbnb-large: 32px;
+  --radius-airbnb-xl: 40px;
   --radius-airbnb-circle: 50%;
 
-  /* === STRIPE DESIGN TOKENS === */
-  /* Deep navy headings (not black) */
-  --color-stripe-heading: #061b31;
-  --color-stripe-label: #273951;
-  --color-stripe-body: #64748d;
-  --color-stripe-border: #e5edf5;
-  --color-stripe-border-focus: #b9b9f9;
-  --color-stripe-purple: #533afd;
-  --color-stripe-purple-hover: #4434d4;
-  --color-stripe-purple-deep: #2e2b8c;
-  --color-stripe-purple-light: #b9b9f9;
-  --color-stripe-brand-dark: #1c1e54;
-  --color-stripe-dark-navy: #0d253d;
-  --color-stripe-ruby: #ea2261;
-  --color-stripe-magenta: #f96bee;
-  --color-stripe-success: #15be53;
-  --color-stripe-success-text: #108c3d;
-
-  /* Stripe blue-tinted shadows */
-  --shadow-stripe-ambient: rgba(23,23,23,0.06) 0px 3px 6px;
-  --shadow-stripe-standard: rgba(23,23,23,0.08) 0px 15px 35px;
-  --shadow-stripe-elevated: rgba(50,50,93,0.25) 0px 30px 45px -30px, rgba(0,0,0,0.1) 0px 18px 36px -18px;
-  --shadow-stripe-deep: rgba(3,3,39,0.25) 0px 14px 21px -14px, rgba(0,0,0,0.1) 0px 8px 17px -8px;
-
-  /* Stripe border radius (conservative) */
+  /* --- Stripe-inspired Conservative Radii --- */
   --radius-stripe-micro: 1px;
   --radius-stripe-standard: 4px;
-  --radius-stripe-comfortable: 5px;
-  --radius-stripe-relaxed: 6px;
-  --radius-stripe-large: 8px;
+  --radius-stripe-comfortable: 6px;
+  --radius-stripe-relaxed: 8px;
+  --radius-stripe-large: 10px;
 
-  /* === TYPOGRAPHY === */
+  /* --- Typography --- */
   /* Fonts loaded via next/font in layout.tsx */
   --font-sans-content: var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-sans-form: var(--font-source-sans-3), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 
-  /* Airbnb typography scale (content/marketing) */
-  --text-airbnb-section: clamp(1.75rem, 2vw + 1rem, 2.5rem);     /* 28-40px */
-  --text-airbnb-card: clamp(1.38rem, 1.5vw + 1rem, 1.75rem);      /* 22-28px */
-  --text-airbnb-subheading: clamp(1.25rem, 1vw + 1rem, 1.5rem);   /* 20-24px */
-  --text-airbnb-ui: clamp(1rem, 0.5vw + 0.875rem, 1.125rem);       /* 16-18px */
-  --text-airbnb-body: clamp(0.88rem, 0.5vw + 0.8rem, 1rem);        /* 14-16px */
-  --text-airbnb-small: clamp(0.81rem, 0.5vw + 0.75rem, 0.88rem);   /* 13-14px */
-  --text-airbnb-tag: clamp(0.75rem, 0.5vw + 0.7rem, 0.81rem);      /* 12-13px */
-  --text-airbnb-badge: clamp(0.69rem, 0.5vw + 0.65rem, 0.75rem);   /* 11-12px */
-  --text-airbnb-micro: clamp(0.5rem, 0.5vw + 0.45rem, 0.56rem);    /* 8-9px */
+  /* --- Airbnb Typography Scale (content/marketing) --- */
+  --text-airbnb-section: clamp(1.875rem, 2vw + 1.125rem, 2.75rem);    /* 30-44px */
+  --text-airbnb-card: clamp(1.375rem, 1.5vw + 1rem, 1.875rem);       /* 22-30px */
+  --text-airbnb-subheading: clamp(1.25rem, 1vw + 1rem, 1.5rem);       /* 20-24px */
+  --text-airbnb-ui: clamp(1rem, 0.5vw + 0.875rem, 1.125rem);         /* 16-18px */
+  --text-airbnb-body: clamp(0.875rem, 0.5vw + 0.8rem, 1rem);          /* 14-16px */
+  --text-airbnb-small: clamp(0.81rem, 0.5vw + 0.75rem, 0.88rem);      /* 13-14px */
+  --text-airbnb-tag: clamp(0.75rem, 0.5vw + 0.7rem, 0.81rem);         /* 12-13px */
+  --text-airbnb-badge: clamp(0.6875rem, 0.5vw + 0.65rem, 0.75rem);    /* 11-12px */
+  --text-airbnb-micro: clamp(0.5rem, 0.5vw + 0.45rem, 0.56rem);      /* 8-9px */
 
-  /* Stripe typography scale (forms/checkout) */
-  --text-stripe-display: clamp(2rem, 3vw + 1.5rem, 3.5rem);        /* 32-56px */
-  --text-stripe-section: clamp(1.5rem, 2vw + 1rem, 2rem);           /* 24-32px */
-  --text-stripe-subheading: clamp(1.125rem, 1vw + 1rem, 1.38rem);   /* 18-22px */
-  --text-stripe-body: clamp(1rem, 0.5vw + 0.875rem, 1.125rem);      /* 16-18px */
-  --text-stripe-caption: clamp(0.81rem, 0.5vw + 0.75rem, 0.88rem);  /* 13-14px */
-  --text-stripe-micro: clamp(0.5rem, 0.5vw + 0.45rem, 0.63rem);     /* 8-10px */
+  /* --- Stripe Typography Scale (forms/checkout) --- */
+  --text-stripe-display: clamp(2rem, 3vw + 1.5rem, 3.5rem);           /* 32-56px */
+  --text-stripe-section: clamp(1.5rem, 2vw + 1rem, 2rem);              /* 24-32px */
+  --text-stripe-subheading: clamp(1.125rem, 1vw + 1rem, 1.38rem);     /* 18-22px */
+  --text-stripe-body: clamp(1rem, 0.5vw + 0.875rem, 1.125rem);        /* 16-18px */
+  --text-stripe-caption: clamp(0.81rem, 0.5vw + 0.75rem, 0.88rem);    /* 13-14px */
+  --text-stripe-micro: clamp(0.5rem, 0.5vw + 0.45rem, 0.63rem);       /* 8-10px */
 
-  /* === SHADOWS (Unified) === */
-  --shadow-card: rgba(0,0,0,0.02) 0px 0px 0px 1px, rgba(0,0,0,0.04) 0px 2px 6px, rgba(0,0,0,0.1) 0px 4px 8px;
-  --shadow-card-hover: rgba(0,0,0,0.08) 0px 4px 12px;
-  --shadow-elevated: rgba(50,50,93,0.25) 0px 30px 45px -30px, rgba(0,0,0,0.1) 0px 18px 36px -18px;
-  --shadow-deep: rgba(3,3,39,0.25) 0px 14px 21px -14px, rgba(0,0,0,0.1) 0px 8px 17px -8px;
-  --shadow-sticky: rgba(0, 0, 0, 0.05) 0px 4px 12px;
+  /* --- Section Spacing --- */
+  --section-header-gap: 1.5rem;
 
-  /* === BORDER RADIUS (Unified) === */
-  --radius-sm: 4px;        /* Stripe standard */
-  --radius-md: 8px;        /* Airbnb standard / Stripe comfortable */
-  --radius-lg: 14px;       /* Airbnb badge */
-  --radius-xl: 20px;       /* Airbnb card */
-  --radius-2xl: 32px;      /* Airbnb large */
-  --radius-full: 9999px;   /* Circle */
-
-  /* === SPACING === */
-  --space-1: 4px;
-  --space-2: 8px;
-  --space-3: 12px;
-  --space-4: 16px;
-  --space-5: 20px;
-  --space-6: 24px;
-  --space-8: 32px;
-  --space-10: 40px;
-  --space-12: 48px;
-  --space-16: 64px;
-  --space-20: 80px;
-
-  /* === TRANSITIONS === */
-  --transition-fast: 150ms ease;
-  --transition-normal: 200ms ease;
-  --transition-slow: 300ms ease;
-  --transition-shadow: box-shadow 200ms ease, transform 200ms ease;
+  /* --- Transitions --- */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-shadow: box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1), transform 200ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+/* --- Root Variables --- */
 :root {
   --background: #ffffff;
-  --foreground: #0f1f2a; /* Deep sea navy, warm not black */
+  --foreground: #0f1f2a; /* Deep sea navy, warm undertone */
 }
 
+/* --- Page Smooth Scroll --- */
 html {
   scroll-behavior: smooth;
 }
 
+/* --- Body with Reduced Motion Support --- */
 body {
   background: var(--background);
   color: var(--foreground);
@@ -243,6 +187,7 @@ body {
 :focus-visible {
   outline: 2px solid var(--color-brand-500);
   outline-offset: 2px;
+  outline-style: solid;
 }
 
 /* Custom scrollbar */
@@ -252,29 +197,35 @@ body {
 }
 ::-webkit-scrollbar-track {
   background: transparent;
-}
-::-webkit-scrollbar-thumb {
-  background: var(--color-brand-200);
   border-radius: var(--radius-full);
 }
+::-webkit-scrollbar-thumb {
+  background: var(--color-sand-300);
+  border-radius: var(--radius-airbnb-circle);
+}
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-brand-300);
+  background: var(--color-sand-400);
+}
+::-webkit-scrollbar-button {
+  background: var(--color-brand-200);
 }
 
 /* Selection */
 ::selection {
-  background: var(--color-brand-200);
-  color: var(--color-brand-900);
+  background: var(--color-brand-100);
+  color: var(--color-brand-800);
 }
 
-/* === UTILITY CLASSES === */
+/* ==========================================================================
+   UTILITY CLASSES
+   ==========================================================================*/
 
-/* Shadows */
+/* --- Shadows --- */
 .shadow-card {
-  box-shadow: var(--shadow-card);
+  box-shadow: var(--shadow-airbnb-card);
 }
 .shadow-card-hover {
-  box-shadow: var(--shadow-card-hover);
+  box-shadow: var(--shadow-airbnb-hover);
 }
 .shadow-elevated {
   box-shadow: var(--shadow-elevated);
@@ -290,11 +241,11 @@ body {
   transition: var(--transition-shadow);
 }
 .transition-shadow-card:hover {
-  box-shadow: var(--shadow-card-hover);
+  box-shadow: var(--shadow-airbnb-hover);
   transform: translateY(-2px);
 }
 
-/* Airbnb-style three-layer shadow */
+/* --- Airbnb-Style Three-Layer Shadows --- */
 .shadow-airbnb-card {
   box-shadow: var(--shadow-airbnb-card);
 }
@@ -302,38 +253,56 @@ body {
   box-shadow: var(--shadow-airbnb-hover);
 }
 
-/* Stripe-style blue-tinted shadows */
-.shadow-stripe-elevated {
-  box-shadow: var(--shadow-stripe-elevated);
-}
-.shadow-stripe-deep {
-  box-shadow: var(--shadow-stripe-deep);
+/* --- Gradient Enhancements --- */
+/* Hero gradient overlay - deep sea to lagoon */
+.hero-gradient {
+  background: linear-gradient(180deg, rgba(15,31,42,0.85) 0%, rgba(15,31,42,0.45) 45%, rgba(15,31,42,0) 100%);
 }
 
-/* Text gradient for hero headings */
-.text-gradient-brand {
-  background: linear-gradient(135deg, var(--color-brand-900) 0%, var(--color-brand-600) 100%);
+/* Coastal gradient accent */
+.coastal-gradient {
+  background: linear-gradient(135deg, var(--color-brand-600) 0%, var(--color-brand-400) 50%, var(--color-accent-500) 100%);
+}
+
+/* Section sand background */
+.sand-bg {
+  background: var(--color-sand-50);
+}
+
+/* --- Text Gradients --- */
+/* Hero heading gradient - deep sea to brand */
+.text-gradient-sea {
+  background: linear-gradient(135deg, var(--color-brand-900) 0%, var(--color-brand-500) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-/* Glassmorphism for sticky nav */
+/* Accent gradient */
+.text-gradient-accent {
+  background: linear-gradient(135deg, var(--color-accent-600) 0%, var(--color-accent-400) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* --- Glassmorphism --- */
 .glass {
   background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.2);
 }
 
-/* Image hover zoom */
+/* --- Image Hover Zoom --- */
 .zoom-hover img {
-  transition: transform 400ms ease;
+  transition: transform 450ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .zoom-hover:hover img {
-  transform: scale(1.05);
+  transform: scale(1.08);
 }
 
-/* Airbnb-style card */
+/* --- Airbnb-Style Card --- */
 .card-airbnb {
   background: var(--color-airbnb-white);
   border-radius: var(--radius-airbnb-card);
@@ -342,239 +311,68 @@ body {
 }
 .card-airbnb:hover {
   box-shadow: var(--shadow-airbnb-hover);
-  transform: translateY(-4px);
+  transform: translateY(-6px);
 }
 
-/* Stripe-style card */
-.card-stripe {
+/* --- Card with Coral Accent Border (Flagship) --- */
+.card-flagship {
   background: var(--color-airbnb-white);
-  border: 1px solid var(--color-stripe-border);
-  border-radius: var(--radius-stripe-comfortable);
-  box-shadow: var(--shadow-stripe-standard);
+  border-radius: var(--radius-airbnb-card);
+  box-shadow: var(--shadow-airbnb-card);
+  border: 2px solid var(--color-accent-50);
   transition: var(--transition-shadow);
 }
-.card-stripe:hover {
-  box-shadow: var(--shadow-stripe-elevated);
-}
-
-/* Button base styles */
-.btn-base {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-2);
-  font-family: var(--font-sans-content);
-  font-weight: 500;
-  font-size: var(--text-airbnb-ui);
-  line-height: 1.25;
-  border-radius: var(--radius-airbnb-standard);
-  padding: var(--space-2) var(--space-4);
-  transition: var(--transition-fast);
-  cursor: pointer;
-  border: none;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.btn-base:focus-visible {
-  outline: 2px solid var(--color-brand-500);
-  outline-offset: 2px;
-}
-
-.btn-base:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
-
-/* Primary button — Airbnb dark (near-black) */
-.btn-primary {
-  background: var(--color-airbnb-text);
-  color: var(--color-airbnb-white);
-}
-.btn-primary:hover:not(:disabled) {
-  background: var(--color-brand-600);
-}
-.btn-primary:focus-visible {
-  box-shadow: 0 0 0 2px var(--color-airbnb-white), 0 0 0 4px var(--color-brand-500);
-}
-
-/* Secondary button — Airbnb circular/ghost */
-.btn-secondary {
-  background: var(--color-airbnb-surface);
-  color: var(--color-airbnb-text);
-  border: 1px solid transparent;
-}
-.btn-secondary:hover:not(:disabled) {
-  background: var(--color-airbnb-border);
-}
-
-/* Stripe-style primary (purple/brand) */
-.btn-stripe-primary {
-  font-family: var(--font-sans-form);
-  font-feature-settings: "ss01";
-  background: var(--color-brand-600);
-  color: white;
-  border-radius: var(--radius-stripe-standard);
-  padding: var(--space-2) var(--space-4);
-}
-.btn-stripe-primary:hover:not(:disabled) {
-  background: var(--color-brand-700);
-}
-
-/* Stripe-style ghost/outlined */
-.btn-stripe-ghost {
-  font-family: var(--font-sans-form);
-  font-feature-settings: "ss01";
-  background: transparent;
-  color: var(--color-brand-600);
-  border: 1px solid var(--color-stripe-border-focus);
-  border-radius: var(--radius-stripe-standard);
-  padding: var(--space-2) var(--space-4);
-}
-.btn-stripe-ghost:hover:not(:disabled) {
-  background: rgba(83, 58, 253, 0.05);
-}
-
-/* Circular nav button — Airbnb style */
-.btn-circle {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  border-radius: var(--radius-airbnb-circle);
-  background: var(--color-airbnb-surface);
-  color: var(--color-airbnb-text);
-  border: none;
-  cursor: pointer;
-  transition: var(--transition-fast);
-  box-shadow: var(--shadow-airbnb-card);
-}
-.btn-circle:hover {
+.card-flagship:hover {
   box-shadow: var(--shadow-airbnb-hover);
-  transform: translateX(4px);
-}
-.btn-circle:focus-visible {
-  outline: 2px solid var(--color-brand-500);
-  outline-offset: 2px;
-}
-.btn-circle:active {
-  transform: scale(0.92);
+  border-color: var(--color-accent-400);
+  transform: translateY(-6px);
 }
 
-/* Input styles — Stripe precision */
-.input-base {
-  width: 100%;
-  font-family: var(--font-sans-form);
-  font-feature-settings: "ss01";
-  font-size: var(--text-stripe-body);
-  color: var(--color-stripe-heading);
-  background: var(--color-airbnb-white);
-  border: 1px solid var(--color-stripe-border);
-  border-radius: var(--radius-stripe-standard);
-  padding: var(--space-3) var(--space-4);
-  transition: var(--transition-fast);
-}
-.input-base::placeholder {
-  color: var(--color-stripe-body);
-}
-.input-base:focus {
-  outline: none;
-  border-color: var(--color-brand-600);
-  box-shadow: 0 0 0 3px rgba(83, 58, 253, 0.15);
-}
-.input-base:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
-.input-base[aria-invalid="true"] {
-  border-color: var(--color-error-500);
-}
-.input-base[aria-invalid="true"]:focus {
-  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15);
-}
-
-/* Label styles */
-.label-base {
-  display: block;
-  font-family: var(--font-sans-form);
-  font-feature-settings: "ss01";
-  font-size: var(--text-stripe-caption);
-  font-weight: 500;
-  color: var(--color-stripe-label);
-  margin-bottom: var(--space-2);
-}
-
-/* Badge — Airbnb pill style */
-.badge {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-1);
-  font-family: var(--font-sans-content);
-  font-size: var(--text-airbnb-badge);
-  font-weight: 600;
-  line-height: 1.18;
-  border-radius: var(--radius-airbnb-badge);
-  padding: var(--space-1) var(--space-3);
-}
-
-.badge-brand {
-  background: var(--color-brand-50);
-  color: var(--color-brand-700);
-  border: 1px solid var(--color-brand-200);
-}
-
-.badge-accent {
-  background: var(--color-accent-50);
-  color: var(--color-accent-700);
-  border: 1px solid var(--color-accent-200);
-}
-
-.badge-success {
-  background: rgba(21, 190, 83, 0.15);
-  color: var(--color-success-700);
-  border: 1px solid rgba(21, 190, 83, 0.3);
-}
-
-/* Container */
-.container {
-  width: 100%;
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 0 var(--space-4);
-}
-.container-sm {
-  max-width: 768px;
-}
-.container-lg {
-  max-width: 1440px;
-}
-
-/* Section spacing */
+/* --- Section Spacing --- */
 .section {
-  padding: var(--space-16) 0;
-}
-.section-sm {
-  padding: var(--space-10) 0;
-}
-.section-lg {
   padding: var(--space-20) 0;
 }
+.section-sm {
+  padding: var(--space-12) 0;
+}
+.section-lg {
+  padding: var(--space-24) 0;
+}
 
-/* Grid utilities */
+/* --- Section Header Pattern --- */
+.section-header {
+  text-align: center;
+  margin-bottom: var(--section-header-gap);
+}
+.section-header .badge {
+  margin: 0 auto var(--space-4);
+  display: block;
+}
+
+/* --- Grid Utilities --- */
 .grid-auto-fit {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: var(--space-6);
 }
-
 .grid-auto-fill {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: var(--space-6);
 }
+.grid-three-col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+  @media (max-width: 1024px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
+}
 
-/* Horizontal scroll for filter pills (Airbnb style) */
+/* --- Horizontal Scroll for Filter Pills --- */
 .pill-bar {
   display: flex;
   gap: var(--space-2);
@@ -593,7 +391,7 @@ body {
   font-family: var(--font-sans-content);
   font-size: var(--text-airbnb-ui);
   font-weight: 600;
-  color: var(--color-airbnb-text);
+  color: var(--color-airbnb-text-secondary);
   background: transparent;
   border: none;
   border-bottom: 2px solid transparent;
@@ -604,39 +402,196 @@ body {
 }
 .pill:hover {
   color: var(--color-brand-600);
-}
-.pill.active {
-  color: var(--color-brand-600);
   border-bottom-color: var(--color-brand-600);
 }
+.pill.active {
+  color: var(--color-brand-900);
+  border-bottom-color: var(--color-brand-600);
+  font-weight: 700;
+}
 
-/* Animations */
+/* --- Animations --- */
 @keyframes fade-in {
-  from { opacity: 0; transform: translateY(8px); }
+  from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: translateY(0); }
 }
 @keyframes slide-up {
-  from { opacity: 0; transform: translateY(16px); }
+  from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
 }
 @keyframes pulse-soft {
   0%, 100% { opacity: 1; }
-  50% { opacity: 0.6; }
+  50% { opacity: 0.8; }
+}
+@keyframes bounce-gentle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
 }
 
 .animate-fade-in {
-  animation: fade-in 400ms ease forwards;
+  animation: fade-in 500ms ease-out forwards;
 }
+.animate-fade-in-delay-1 { animation-delay: 100ms; }
+.animate-fade-in-delay-2 { animation-delay: 200ms; }
+.animate-fade-in-delay-3 { animation-delay: 300ms; }
+.animate-fade-in-delay-4 { animation-delay: 400ms; }
+.animate-fade-in-delay-5 { animation-delay: 500ms; }
 .animate-slide-up {
-  animation: slide-up 500ms ease forwards;
+  animation: slide-up 600ms ease-out forwards;
 }
-.animate-pulse-soft {
-  animation: pulse-soft 2s ease-in-out infinite;
+.animate-slide-up-delay-1 { animation-delay: 100ms; }
+.animate-slide-up-delay-2 { animation-delay: 200ms; }
+.animate-slide-up-delay-3 { animation-delay: 300ms; }
+.animate-slide-up-delay-4 { animation-delay: 400ms; }
+.animate-slide-up-delay-5 { animation-delay: 500ms; }
+.animate-fade-in-up {
+  animation: fade-in-up 500ms ease-out forwards;
+}
+.animate-fade-in-up-delay-1 { animation-delay: 100ms; }
+.animate-fade-in-up-delay-2 { animation-delay: 200ms; }
+.animate-fade-in-up-delay-3 { animation-delay: 300ms; }
+.animate-fade-in-up-delay-4 { animation-delay: 400ms; }
+.animate-fade-in-up-delay-5 { animation-delay: 500ms; }
+.animate-scale-in {
+  animation: scale-in 300ms ease-out forwards;
+}
+.animate-bounce-gentle {
+  animation: bounce-gentle 2s ease-in-out infinite;
 }
 
-/* Staggered animation delays */
-.delay-1 { animation-delay: 100ms; }
-.delay-2 { animation-delay: 200ms; }
-.delay-3 { animation-delay: 300ms; }
-.delay-4 { animation-delay: 400ms; }
-.delay-5 { animation-delay: 500ms; }
+/* --- Sticky Note Pattern --- */
+.sticky-note {
+  background: var(--color-warning-50);
+  border: 1px solid var(--color-warning-200);
+  border-radius: var(--radius-airbnb-subtle);
+  padding: var(--space-3);
+  color: var(--color-warning-700);
+  font-size: var(--text-airbnb-small);
+}
+
+/* --- Badge Enhancements --- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-family: var(--font-sans-content);
+  font-size: var(--text-airbnb-badge);
+  font-weight: 600;
+  line-height: 1.18;
+  border-radius: var(--radius-airbnb-badge);
+  padding: var(--space-1) var(--space-3);
+}
+.badge-brand {
+  background: var(--color-brand-50);
+  color: var(--color-brand-800);
+  border: 1px solid var(--color-brand-200);
+}
+.badge-accent {
+  background: var(--color-accent-50);
+  color: var(--color-accent-800);
+  border: 1px solid var(--color-accent-200);
+}
+.badge-sea {
+  background: var(--color-brand-50);
+  color: var(--color-brand-800);
+  border: 1px solid var(--color-brand-100);
+}
+.badge-flagship {
+  background: linear-gradient(135deg, var(--color-accent-500), var(--color-accent-600));
+  color: white;
+}
+.badge-success {
+  background: rgba(34, 197, 94, 0.15);
+  color: var(--color-success-700);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+.badge-warning {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--color-warning-700);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+/* --- Container --- */
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+.container-sm {
+  max-width: 768px;
+  padding: 0 var(--space-4);
+}
+.container-lg {
+  max-width: 1600px;
+  padding: 0 var(--space-8);
+}
+
+/* --- Section with Coastal Gradient Background --- */
+.section-coastal {
+  background: var(--color-sand-50);
+}
+
+/* --- CTA Banner --- */
+.cta-banner {
+  background: linear-gradient(135deg, var(--color-brand-50) 0%, var(--color-sand-50) 100%);
+  border-radius: var(--radius-airbnb-large);
+  padding: var(--space-8) var(--space-6);
+  border: 1px solid var(--color-brand-100);
+}
+
+/* --- Trust Badge Pattern --- */
+.trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--color-brand-50);
+  border: 1px solid var(--color-brand-100);
+  border-radius: var(--radius-airbnb-badge);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-airbnb-small);
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (Mobile-First)
+   ==========================================================================*/
+
+@media (min-width: 640px) { /* sm */
+  .pill {
+    font-size: clamp(0.75rem, 0.5vw + 0.7rem, 0.81rem);
+  }
+}
+
+@media (min-width: 768px) { /* md */
+  .container-sm { max-width: 1024px; }
+  .section { padding: var(--space-20) 0; }
+}
+
+@media (min-width: 1024px) { /* lg */
+  .container-lg { max-width: 1400px; }
+  .grid-three-col { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (min-width: 1280px) { /* xl */
+  .container { max-width: 1400px; }
+}
+
+/* ==========================================================================
+   PRINT MEDIA
+   ==========================================================================*/
+@media print {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { 
+    animation: none !important; 
+    transition: none !important; 
+  }
+  .no-print { display: none; }
+}

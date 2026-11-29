@@ -4,8 +4,8 @@ import { cn } from "@/lib/utils";
 export type ContainerSize = "sm" | "md" | "lg" | "xl" | "full";
 
 const SIZES: Record<ContainerSize, string> = {
-  sm: "max-w-3xl",
-  md: "max-w-5xl",
+  sm: "max-w-2xl",
+  md: "max-w-4xl",
   lg: "max-w-6xl",
   xl: "max-w-7xl",
   full: "max-w-full",

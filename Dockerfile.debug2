@@ -1,0 +1,33 @@
+FROM node:20-alpine AS base
+FROM base AS deps
+RUN apk add --no-cache libc6-compat
+WORKDIR /app
+COPY package.json package-lock.json* ./
+COPY prisma ./prisma/
+RUN npm install
+
+FROM base AS builder
+WORKDIR /app
+COPY --from=deps /app/node_modules ./node_modules
+COPY . .
+RUN rm -rf node_modules/.prisma/client 2>/dev/null; rm -rf node_modules/@prisma/client 2>/dev/null
+RUN npm install @prisma/client@6.8.0 --no-save 2>&1 | tail -3
+RUN npx prisma generate 2>&1
+RUN grep phone node_modules/.prisma/client/index.d.ts | head -3 || echo 'phone NOT in generated types'
+RUN grep resetToken node_modules/.prisma/client/index.d.ts | head -3 || echo 'resetToken NOT in generated types'
+RUN npm run build 2>&1
+
+FROM base AS runner
+WORKDIR /app
+ENV NODE_ENV=production
+RUN addgroup --system --gid 1001 nodejs
+RUN adduser --system --uid 1001 nextjs
+COPY --from=builder /app/public ./public
+COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
+COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
+COPY --from=builder /app/prisma ./prisma
+USER nextjs
+EXPOSE 3000
+ENV PORT=3000
+ENV HOSTNAME=0.0.0.0
+CMD [node, server.js]

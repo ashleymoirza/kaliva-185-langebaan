@@ -1,0 +1,39 @@
+model Property {
+  id            String   @id @default(cuid())
+  name          String
+  slug          String   @unique
+  description   String   @db.Text
+  shortDesc     String   @db.Text
+  address       String
+  city          String
+  province      String
+  country       String   @default("South Africa")
+  latitude      Float?
+  longitude     Float?
+  pricePerNight Float
+  maxGuests     Int
+  bedrooms      Int
+  bathrooms     Int
+  amenities     String[]
+  images        String[]
+  isActive      Boolean  @default(true)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  bookings     Booking[]
+  availability Availability[]
+  reviews      Review[]
+}
+
+model Availability {
+  id            String   @id @default(cuid())
+  propertyId    String
+  date          DateTime @db.Date
+  isAvailable   Boolean  @default(true)
+  priceOverride Float?
+  minStay       Int      @default(1)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  property Property @relation(fields: [propertyId], references: [id], onDelete: Cascade)
+  @@unique([propertyId, date])
+  @@index([date])
+}

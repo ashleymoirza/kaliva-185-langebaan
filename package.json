@@ -1,43 +1,44 @@
 {
-  "name": "kaliva-185-langebaan",
+  "name": "kaliva-185",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
+    "lint": "next lint",
     "db:generate": "prisma generate",
+    "db:push": "prisma db push",
     "db:migrate": "prisma migrate dev",
-    "seed": "npx tsx prisma/seed.ts",
-    "worker": "npx tsx lib/queue/worker-entry.ts",
-    "worker:dev": "npx tsx --watch lib/queue/worker-entry.ts",
-    "test:booking": "npx tsx tests/booking-flow.test.ts"
+    "db:studio": "prisma studio"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
   },
   "dependencies": {
-    "@prisma/adapter-pg": "^7.10.1",
-    "@prisma/client": "^7.10.1",
-    "bcryptjs": "^3.0.3",
-    "bullmq": "^6.7.10",
-    "framer-motion": "^14.14.0",
-    "ioredis": "^6.1.0",
-    "jose": "^6.2.18",
-    "next": "16.4.6",
-    "pg": "^8.23.1",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "zod": "^4.6.7"
+    "@prisma/client": "6.8.0",
+    "bcryptjs": "^2.4.3",
+    "framer-motion": "^11.3.2",
+    "jose": "^6.2.19",
+    "lucide-react": "^1.84.0",
+    "next": "14.2.5",
+    "nodemailer": "^10.6.2",
+    "pdf-lib": "^1.17.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^3.23.8"
   },
   "devDependencies": {
-    "@tailwindcss/turbopack": "4.3.3",
-    "@types/bcryptjs": "^2.4.6",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.4.6",
-    "prisma": "^7.10.1",
-    "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "@types/node": "^20.14.12",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.19",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.5",
+    "postcss": "^8.4.40",
+    "prisma": "6.8.0",
+    "tailwindcss": "^3.4.7",
+    "typescript": "^5.5.4"
   }
 }

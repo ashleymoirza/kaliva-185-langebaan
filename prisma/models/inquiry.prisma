@@ -1,0 +1,34 @@
+model Inquiry {
+  id        String        @id @default(cuid())
+  userId    String?
+  name      String
+  email     String
+  phone     String?
+  message   String        @db.Text
+  status    InquiryStatus @default(NEW)
+  source    String?
+  aiSummary String?       @db.Text
+  aiTags    String[]
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+  @@index([email])
+  @@index([status])
+}
+
+model Review {
+  id         String   @id @default(cuid())
+  userId     String
+  propertyId String
+  bookingId  String   @unique
+  rating     Int
+  comment    String?  @db.Text
+  isPublic   Boolean  @default(true)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  property Property @relation(fields: [propertyId], references: [id], onDelete: Cascade)
+  booking  Booking  @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+  @@index([propertyId])
+  @@index([userId])
+}

@@ -1,0 +1,14 @@
+model Payment {
+  id          String        @id @default(cuid())
+  bookingId   String
+  amount      Float
+  currency    String        @default("ZAR")
+  method      PaymentMethod
+  status      PaymentStatus @default(PENDING)
+  providerRef String?
+  metadata    Json?
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+  booking Booking @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+  @@index([bookingId])
+}

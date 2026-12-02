@@ -1,0 +1,50 @@
+# Protection of Personal Information Act (POPIA) Policy — Kaliva 185
+
+## 1. Purpose
+This policy outlines how Kaliva 185 collects, processes, stores, and protects personal information in compliance with South Africa's Protection of Personal Information Act (POPIA).
+
+## 2. Information We Collect
+- Guest name, email address, phone number
+- Booking details (check-in/out dates, number of guests)
+- Payment information (processed via Ozow — we do not store card details)
+- Communication history (emails, quote requests)
+
+## 3. How We Use Your Information
+- To process and confirm bookings
+- To send booking confirmations, invoices, and payment receipts
+- To communicate about your stay (check-in instructions, local recommendations)
+- To comply with legal and regulatory obligations
+
+## 4. Data Storage and Security
+- Personal information is stored securely in our database (PostgreSQL)
+- Access to personal data is restricted to authorized personnel only
+- Payment data is handled by Ozow's secure PCI-compliant platform
+- All data transmission uses TLS encryption
+- Server access is protected by SSH key authentication and UFW firewall
+
+## 5. Data Retention
+- Booking records are retained for 3 years for tax and legal purposes
+- Guest contact information is retained for marketing communications only with explicit consent
+- You may request deletion of your personal data at any time
+
+## 6. Your Rights Under POPIA
+- Right to Access: You may request a copy of all personal information we hold about you
+- Right to Correction: You may request correction of inaccurate or outdated information
+- Right to Deletion: You may request deletion of your personal information (subject to legal retention requirements)
+- Right to Object: You may object to the processing of your personal information for specific purposes
+
+## 7. Data Breach Protocol
+In the event of a data breach, Kaliva 185 will:
+- Notify affected individuals within 72 hours
+- Notify the Information Regulator as required by POPIA
+- Take immediate steps to contain and remediate the breach
+
+## 8. Third-Party Sharing
+- Payment processing: Ozow (secure payment gateway)
+- Email communications: via our secure email service
+- We do not sell or share personal information for marketing purposes without explicit consent
+
+## 9. Contact
+For POPIA-related inquiries, contact: info@kaliva185.co.za
+
+Last updated: November 2025
